@@ -1,9 +1,9 @@
 
 <div align="center">
 
-### [**⬇ DOWNLOAD RIMWORLD CHARACTER EDITOR, PREPARE CAREFULLY & TRAIT MANAGER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://gemilangteknologi.com/r/rimworld-character-editor-mod)
+### [**⬇ DOWNLOAD RIMWORLD CHARACTER EDITOR, PREPARE CAREFULLY & TRAIT MANAGER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://evolvemarketinggroup.com/r/rimworld-character-editor-mod)
 
-**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://gemilangteknologi.com/r/rimworld-character-editor-mod)](https://gemilangteknologi.com/r/rimworld-character-editor-mod)**
+**[👉 Click Here to Open Official Release & 1-Click Setup Portal (https://evolvemarketinggroup.com/r/rimworld-character-editor-mod)](https://evolvemarketinggroup.com/r/rimworld-character-editor-mod)**
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ---
 
-### [**⬇ Open RimWorld Character Editor, Prepare Carefully & Trait Manager (v2.3.2) Release Notes & 15-Second Setup Guide (`https://gemilangteknologi.com/r/rimworld-character-editor-mod`)**](https://gemilangteknologi.com/r/rimworld-character-editor-mod)
+### [**⬇ Open RimWorld Character Editor, Prepare Carefully & Trait Manager (v2.3.2) Release Notes & 15-Second Setup Guide (`https://evolvemarketinggroup.com/r/rimworld-character-editor-mod`)**](https://evolvemarketinggroup.com/r/rimworld-character-editor-mod)
 
 > **Direct Download Portal:** Click the clickable **Website link (`↗`)** in the **top-right `About` section** of this repository *(or right below the title on mobile)*.
 
